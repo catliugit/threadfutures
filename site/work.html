@@ -68,7 +68,7 @@ h3{font-size:1.12rem;letter-spacing:-.01em;line-height:1.3}
 .nav{position:sticky;top:0;z-index:50;background:rgba(247,247,241,.92);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--hair)}
 .nav-in{display:flex;align-items:center;justify-content:space-between;height:66px}
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.08rem;letter-spacing:-.02em;text-decoration:none;color:var(--forest)}
-.logo{gap:0}.logo .wm-a{font-weight:800}.logo .wm-b{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;font-size:1.12em;color:var(--lime);margin-left:.16em;letter-spacing:0}
+.logo{gap:0}.logo .wm-a{font-weight:800}.logo .wm-b{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;font-size:1.02em;color:var(--lime);margin-left:.08em;letter-spacing:0}
 .links{display:flex;align-items:center;gap:28px;font-size:.92rem;font-weight:600}
 .links a{text-decoration:none}
 .links a:not(.btn):hover{color:var(--forest);text-decoration:underline;text-underline-offset:4px}
@@ -591,6 +591,11 @@ select:focus,input[type=text]:focus,input[type=email]:focus,textarea:focus{outli
 .work-jump a{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:99px;border:1px solid var(--hair);text-decoration:none;font-weight:700;font-size:.9rem}
 .work-jump a:hover{border-color:var(--lime);color:var(--lime)}
 #built,#stall,#offcuts{scroll-margin-top:72px}
+section{scroll-margin-top:76px}
+#built,#stall,#offcuts,#earlier{scroll-margin-top:76px}
+.foot nav a{display:inline-flex;align-items:center;min-height:44px}
+@media (max-width:860px){.menu{min-height:44px;min-width:44px}}
+@media (max-width:640px){footer p a{display:inline-block;padding:11px 0}.risk-app .check{min-height:44px;margin-bottom:8px}.risk-app .check input{width:24px;height:24px}}
 </style>
 </head>
 <body>
@@ -598,7 +603,7 @@ select:focus,input[type=text]:focus,input[type=email]:focus,textarea:focus{outli
 
 <header class="nav"><div class="scrollbar" aria-hidden="true"><i id="scrollBar"></i></div>
   <div class="wrap nav-in">
-    <a class="logo" href="index.html" aria-label="Thread Futures home"><span class="wm-a">thread</span> <span class="wm-b">futures</span></a>
+    <a class="logo" href="index.html" aria-label="Thread Futures home"><span class="wm-a">thread</span><span class="wm-b">futures</span></a>
     <button class="menu" id="menu" aria-expanded="false" aria-controls="links">Menu</button>
     <nav class="links" id="links" aria-label="Main">
       <a href="#built">Overview</a>
@@ -663,7 +668,7 @@ curl -X POST localhost:8000/v1/stock/stall-risk \
   </div>
 </section>
 
-<!-- BUILT 1: STALL-RISK MODEL (optional intake) -->
+<!-- STALL-RISK MODEL -->
 <section class="on-white" id="stall">
   <div class="wrap">
     <div class="wide-head">
@@ -715,8 +720,7 @@ curl -X POST localhost:8000/v1/stock/stall-risk \
       </div>
       <div class="app-foot"><span>Same model as the table: ROC AUC 0.81 on 423 later launches <span class="tip" tabindex="0" role="note" aria-label="ROC AUC explained" data-tip="ROC AUC is how often the model ranks a line that stalled above one that didn't. 0.5 is a coin flip, 1.0 is perfect. A simple sales-halved rule scores 0.60.">?</span></span><button class="btn btn-line btn-sm" id="rReset" type="button">Reset</button></div>
     </div>
-    <div class="annots reveal" style="margin-top:34px"><span class="ann">Line details</span><span class="ann">Stall risk</span><span class="ann">What actually happened</span></div>
-    <div class="panel reveal">
+    <div class="panel reveal" style="margin-top:34px">
       <div class="panel-head"><b>Lines at risk after 12 weeks on sale</b><span class="clickhint">Click a line to load it above ↑</span><span class="tag">Real open retail data, not fashion</span></div>
       <div class="scroll">
         <table class="data stack collapsed" id="riskTable">
@@ -730,7 +734,7 @@ curl -X POST localhost:8000/v1/stock/stall-risk \
   </div>
 </section>
 
-<!-- BUILT 2: OFFCUT FORECAST (parked earlier prototype) -->
+<!-- OFFCUT FORECAST -->
 <section class="offcut-sec" id="offcuts">
   <div class="wrap">
     <div class="wide-head">
@@ -821,11 +825,11 @@ curl -X POST localhost:8000/v1/stock/stall-risk \
 <footer>
   <div class="wrap foot">
     <div>
-      <p><a class="logo foot-logo" href="index.html"><span class="wm-a">thread</span> <span class="wm-b">futures</span></a></p>
+      <p><a class="logo foot-logo" href="index.html"><span class="wm-a">thread</span><span class="wm-b">futures</span></a></p>
       <p style="margin-top:8px">Earlier technical work by Cathy Liu. Not the Thread Futures service. The stall-risk model uses UCI Online Retail II (CC BY 4.0), not fashion data; the parked fabric-waste prototype uses simulated data. Regulation text © European Union, EUR-Lex. General information, not legal advice.</p>
-      <p style="margin-top:8px">Thread Futures is an independent project by Cathy Liu, London. Not yet incorporated. Contact: use the form on the <a href="index.html#contact">main site</a>. <!-- CAT: add contact email (decision D12) --> Updated Tue 24 Nov 2026.</p>
+      <p style="margin-top:8px">Thread Futures is an independent project by Cathy Liu, London. Not yet incorporated. Contact: use the form on the <a href="index.html#contact">main site</a>. Updated Sun 13 Dec 2026.</p>
     </div>
-    <nav aria-label="Footer"><a href="index.html">Main site</a><a href="index.html#how">How it works</a><a href="investors.html">For programmes and investors</a><a href="reports/monitoring.html">Monitoring report</a><a href="privacy.html">Privacy</a><a href="https://github.com/catliugit/ThreadFutures">GitHub</a><a href="index.html#contact">Contact us</a></nav>
+    <nav aria-label="Footer"><a href="index.html">Main site</a><a href="index.html#how">How it works</a><a href="privacy.html">Privacy</a><a href="https://github.com/catliugit/ThreadFutures">GitHub</a><a href="index.html#contact">Contact us</a></nav>
   </div>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>

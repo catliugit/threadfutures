@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /investors.html
 Disallow: /thanks.html
 Sitemap: https://threadfutures.com/sitemap.xml
