@@ -1,8 +1,8 @@
 # Architecture
 
-Architecture (updated Tue 24 Nov 2026). Two things live in this repo: (1) the resale desk, PLANNED (designed, not built; run in a Google Sheet until the 26 Feb 2027 decision), and (2) earlier portfolio and skills work (Parts 1–17), which is proof I can build, not the product. Built with AI-assisted tooling, reviewed and tested by me.
+Architecture (updated Tue 24 Nov 2026). Two things live in this repo: (1) the resale desk, PLANNED (designed, not built; run in a Google Sheet until the 12 Mar 2027 decision), and (2) earlier portfolio and skills work (Parts 1–17), which is proof I can build, not the product. Built with AI-assisted tooling, reviewed and tested by me.
 
-Until the 26 Feb 2027 decision we build nothing new: we use spreadsheets (the Google Sheet CRM, lot sheets, bid form and calculator), and scripts only when a real stock list or a real bid run needs them. No hosted app, no logins, no Stock Health index.
+Until the 12 Mar 2027 decision we build nothing new: we use spreadsheets (the Google Sheet CRM, lot sheets, bid form and calculator), and scripts only when a real stock list or a real bid run needs them. No hosted app, no logins, no Stock Health index.
 
 Thread Futures is a B2B resale service for fashion brands: we act as their sales team for stock they can't sell themselves (checking, finding buyers such as off-price retailers/resale platforms, contracts), and give them the money from each sale plus a record of which approved buyer took each lot, and what they declare happened next. The brand keeps ownership of the stock until it is sold, invoices each buyer and is paid directly. We invoice only our fee.
 
@@ -25,7 +25,7 @@ This file is the one technical map of the whole product. It replaces the Part 18
 
 ## 1. The resale desk (PLANNED): technical map
 
-**Status: PLANNED (designed, not built).** Every step below runs by hand in a Google Sheet, the existing lot sheets, the bid form, the Recovery Calculator and email until the 26 Feb 2027 GO / PIVOT / STOP decision. The module names (M1–M10) are the Operating Playbook's; the code they describe is not written. Every number in this section is ILLUSTRATIVE [E] unless it says otherwise.
+**Status: PLANNED (designed, not built).** Every step below runs by hand in a Google Sheet, the existing lot sheets, the bid form, the Recovery Calculator and email until the 12 Mar 2027 GO / PIVOT / STOP decision. The module names (M1–M10) are the Operating Playbook's; the code they describe is not written. Every number in this section is ILLUSTRATIVE [E] unless it says otherwise.
 
 ### 1.1 Process map
 
@@ -259,7 +259,7 @@ Dotted arrows into `site/` are manual export steps. `site/` is the live website 
 | dbt pipeline | `dbt/` | **Maybe later** | Bronze → silver → gold on real open retail data, 22 data tests. Not run in CI. Could be reused for brands' stock files after pilots. |
 | Stall-risk model, experiment, monitoring | `src/stock/` | **Maybe later** | ROC AUC 0.8118 vs 0.5994 for a simple rule; top-20% precision 32% vs a 10.6% base rate. Real UCI Online Retail II data (a UK giftware wholesaler: not fashion, not a customer). A possible input to prevention ("make less"), a later stage. |
 | Offcut forecast and purchase-order agent | `src/offcut/` | **Parked** | Earlier exploratory work for a previous idea (garment factories), not the product. SIMULATED data (MAPE 8.8% vs 20.25% for the baseline). Kept as proof of build. |
-| Resale desk | [§1 above](#1-the-resale-desk-planned-technical-map) (Part 18 in [`6_planned.md`](6_planned.md#part-18-batch-report-prototype) is superseded) | **PLANNED** (designed, not built) | The product's technical map, data model and fee algorithm. Runs in a Google Sheet until the 26 Feb 2027 decision. |
+| Resale desk | [§1 above](#1-the-resale-desk-planned-technical-map) (Part 18 in [`6_planned.md`](6_planned.md#part-18-batch-report-prototype) is superseded) | **PLANNED** (designed, not built) | The product's technical map, data model and fee algorithm. Runs in a Google Sheet until the 12 Mar 2027 decision. |
 
 ### 2.2 Files that write into `site/`
 
@@ -291,7 +291,7 @@ The docs are grouped by theme. Each themed doc holds, for every part, a header b
 | [5_platform.md](5_platform.md) | 09 API service, 10 CI and Docker build |
 | [6_planned.md](6_planned.md) | 11 to 17 (skills plans, not built); Part 18 superseded by §1 |
 
-Parts 1 to 10 are built and public at https://github.com/catliugit/ThreadFutures: they are earlier portfolio and skills work, proof I can build, not the product. Parts 11 to 17 are skills plans, not the product, and none is being built before the 26 Feb 2027 decision. Part 18's old batch report design (built around donation offers and recycler statements for the earlier returns-and-damaged model) is superseded by the resale desk map in §1. The offcut forecast (Part 1) and the purchase-order agent (Part 8) are earlier exploratory work for a previous idea (garment factories), not the product.
+Parts 1 to 10 are built and public at https://github.com/catliugit/ThreadFutures: they are earlier portfolio and skills work, proof I can build, not the product. Parts 11 to 17 are skills plans, not the product, and none is being built before the 12 Mar 2027 decision. Part 18's old batch report design (built around donation offers and recycler statements for the earlier returns-and-damaged model) is superseded by the resale desk map in §1. The offcut forecast (Part 1) and the purchase-order agent (Part 8) are earlier exploratory work for a previous idea (garment factories), not the product.
 
 Numbers come from the repo's models/*.json files; re-checked against them and dbt/target/run_results.json on 21 Nov 2026; labels re-checked on 24 Nov 2026. Earlier check on 17 Nov 2026 (parts 7 to 10 against models/*.json, tests/ and the CI log of 17 Nov 2026: 23 tests passed).
 

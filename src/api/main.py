@@ -1,6 +1,6 @@
 """Thread Futures API: offcut forecasts, stall risk for unsold stock, and regulation search.
 
-Demo API for the earlier models. Parked until after the 26 Feb 2027 decision (build rule):
+Demo API for the earlier models. Parked until after the 12 Mar 2027 decision (build rule):
 it is portfolio work, not the resale desk.
 
     uvicorn api.main:app --app-dir src --reload
