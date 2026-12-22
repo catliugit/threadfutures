@@ -2,7 +2,7 @@
 
 Parts that are planned and not built (updated Tue 24 Nov 2026). Parts 11 to 17 are skills plans that would extend the earlier portfolio work. Part 18, the old batch report design, is superseded: the resale desk's technical map now lives in [ARCHITECTURE.md §1](ARCHITECTURE.md#1-the-resale-desk-planned-technical-map).
 
-Thread Futures is a B2B resale service for fashion brands: we act as their sales team for stock they can't sell themselves (checking, finding buyers such as off-price retailers/resale platforms, contracts), and give them the money from each sale plus a record of which approved buyer took each lot, and what they declare happened next. The resale desk is PLANNED (designed, not built): its map is in [ARCHITECTURE.md §1](ARCHITECTURE.md#1-the-resale-desk-planned-technical-map). The code described here is earlier portfolio and skills work: proof I can build, not the product. Until the 26 Feb 2027 decision we build nothing new: we use spreadsheets (the Google Sheet CRM, lot sheets, bid form and calculator), and scripts only when a real stock list or a real bid run needs them. No hosted app, no logins, no Stock Health index. See [ARCHITECTURE.md](ARCHITECTURE.md) for how the parts fit together. Updated Tue 24 Nov 2026.
+Thread Futures is a B2B resale service for fashion brands: we act as their sales team for stock they can't sell themselves (checking, finding buyers such as off-price retailers/resale platforms, contracts), and give them the money from each sale plus a record of which approved buyer took each lot, and what they declare happened next. The resale desk is PLANNED (designed, not built): its map is in [ARCHITECTURE.md §1](ARCHITECTURE.md#1-the-resale-desk-planned-technical-map). The code described here is earlier portfolio and skills work: proof I can build, not the product. Until the 12 Mar 2027 decision we build nothing new: we use spreadsheets (the Google Sheet CRM, lot sheets, bid form and calculator), and scripts only when a real stock list or a real bid run needs them. No hosted app, no logins, no Stock Health index. See [ARCHITECTURE.md](ARCHITECTURE.md) for how the parts fit together. Updated Tue 24 Nov 2026.
 
 Each part starts with a header block (discipline, methodology, tools, status), then the short part note, then the full step-by-step guide.
 
@@ -30,7 +30,7 @@ Each part starts with a header block (discipline, methodology, tools, status), t
 
 ## Overview of Parts 11 to 17
 
-> **Skills plans (portfolio), not the product.** None is being built before the 26 Feb 2027 decision. Whether to move Parts 1–17 into a personal portfolio repo is Cat's decision after GO (D16).
+> **Skills plans (portfolio), not the product.** None is being built before the 12 Mar 2027 decision. Whether to move Parts 1–17 into a personal portfolio repo is Cat's decision after GO (D16).
 
 > **PLANNED, NOT BUILT.** Nothing in Parts 11 to 17 exists in the repo yet. None of it is claimed on the website until it's built, in the repo and its numbers are saved under `models/`.
 
@@ -438,7 +438,7 @@ Live API URL on Azure. Optional.
 
 ## Part 18: Batch report prototype
 
-**Superseded (24 Nov 2026).** Part 18 described a batch report built around donation offers and recycler statements for the earlier returns-and-damaged model, estimated at 'about 4 days'. The resale desk's technical map, data model and fee algorithm now live in [ARCHITECTURE.md §1](ARCHITECTURE.md#1-the-resale-desk-planned-technical-map). Nothing is built before the 26 Feb 2027 decision.
+**Superseded (24 Nov 2026).** Part 18 described a batch report built around donation offers and recycler statements for the earlier returns-and-damaged model, estimated at 'about 4 days'. The resale desk's technical map, data model and fee algorithm now live in [ARCHITECTURE.md §1](ARCHITECTURE.md#1-the-resale-desk-planned-technical-map). Nothing is built before the 12 Mar 2027 decision.
 
 ---
 

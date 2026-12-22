@@ -2,7 +2,7 @@
 
 Language-model and retrieval work: regulation search over EU law text (Part 07) and the purchase-order agent (Part 08, earlier exploratory work for a previous idea, garment factories, not the product).
 
-Thread Futures is a B2B resale service for fashion brands: we act as their sales team for stock they can't sell themselves (checking, finding buyers such as off-price retailers/resale platforms, contracts), and give them the money from each sale plus a record of which approved buyer took each lot, and what they declare happened next. The resale desk is PLANNED (designed, not built): its map is in [ARCHITECTURE.md §1](ARCHITECTURE.md#1-the-resale-desk-planned-technical-map). The code described here is earlier portfolio and skills work: proof I can build, not the product. Until the 26 Feb 2027 decision we build nothing new: we use spreadsheets (the Google Sheet CRM, lot sheets, bid form and calculator), and scripts only when a real stock list or a real bid run needs them. No hosted app, no logins, no Stock Health index. See [ARCHITECTURE.md](ARCHITECTURE.md) for how the parts fit together. Updated Tue 24 Nov 2026.
+Thread Futures is a B2B resale service for fashion brands: we act as their sales team for stock they can't sell themselves (checking, finding buyers such as off-price retailers/resale platforms, contracts), and give them the money from each sale plus a record of which approved buyer took each lot, and what they declare happened next. The resale desk is PLANNED (designed, not built): its map is in [ARCHITECTURE.md §1](ARCHITECTURE.md#1-the-resale-desk-planned-technical-map). The code described here is earlier portfolio and skills work: proof I can build, not the product. Until the 12 Mar 2027 decision we build nothing new: we use spreadsheets (the Google Sheet CRM, lot sheets, bid form and calculator), and scripts only when a real stock list or a real bid run needs them. No hosted app, no logins, no Stock Health index. See [ARCHITECTURE.md](ARCHITECTURE.md) for how the parts fit together. Updated Tue 24 Nov 2026.
 
 Each part starts with a header block (discipline, methodology, tools, status), then the short part note, then the full step-by-step guide.
 
@@ -289,7 +289,7 @@ I expected BM25 to win. On 22 short, similar-length passages, its length normali
 - Lexical search only; no embeddings yet.
 - The generated-answer path (`answer()`) is optional and needs an LLM API key. It isn't evaluated on a set of questions; only the citation check is unit-tested.
 - The citation check confirms a cited passage was retrieved, not that it supports the claim.
-- **General information, not legal advice.** It doesn't yet include Delegated Regulation (EU) 2026/296 (the ten derogations, adopted and applying from 19 July 2026) or Implementing Regulation (EU) 2026/2 (the disclosure format, applying from 2 March 2027). The corpus is ESPR articles only (22 passages), so treat answers about exceptions as incomplete. Adding those texts waits until after the 26 Feb 2027 decision.
+- **General information, not legal advice.** It doesn't yet include Delegated Regulation (EU) 2026/296 (the ten derogations, adopted and applying from 19 July 2026) or Implementing Regulation (EU) 2026/2 (the disclosure format, applying from 2 March 2027). The corpus is ESPR articles only (22 passages), so treat answers about exceptions as incomplete. Adding those texts waits until after the 12 Mar 2027 decision.
 - Not fashion-specific beyond the regulation itself; not used by a customer.
 
 ---
